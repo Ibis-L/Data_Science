@@ -1,0 +1,9 @@
+﻿Loading data...
+Cleaning data...
+--- Stats by Sentiment ---
+  sentiment  avg_daily_pnl  median_daily_pnl  avg_win_rate  avg_trade_frequency  avg_trade_size  avg_long_short
+0      Fear    5185.146443        122.737038      0.609863            80.188608     8529.859802     8739.032501
+1     Greed    4144.208334        265.247725      0.615607            63.419080     5954.632633     7804.999913
+2   Neutral    3438.618818        167.551743      0.613455            75.470745     6963.694861    67926.716189
+
+
